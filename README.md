@@ -1,88 +1,79 @@
+<p align="right"><b>English</b> &nbsp;·&nbsp; <a href="README.pt-BR.md">Português</a></p>
+
+<p align="center"><img src="imagens/cover-en.webp" width="100%" alt="Okku: download videos, music and GIFs from X, YouTube, Instagram, TikTok, SoundCloud, Twitch and Bluesky"></p>
+
+<p align="center"><a href="https://github.com/PandaShu/okku/releases/latest"><img src="imagens/baixar-en.png" height="58" alt="Download for Windows"></a></p>
+
+<p align="center">Free, no account, no ads. For 64-bit Windows 10 and 11.</p>
+
+<p align="center"><img src="imagens/download-en.gif" width="100%" alt="Pasting a link in Okku, choosing 1080p and downloading the video"></p>
+
 <p align="center">
-  <img src="imagens/okku.png" alt="Tela do Okku: panda de óculos escuros e camisa havaiana ao lado dos botões de baixar" width="820">
+  <img src="imagens/music-en.gif" width="49%" alt="Turning a link into an MP3 file">
+  <img src="imagens/discord-en.gif" width="49%" alt="Dropping a 38.6 MB video and getting a 19.3 MB one for Discord">
 </p>
 
-<h1 align="center">Okku</h1>
+<p align="center"><img src="imagens/gif-editor-en.gif" width="100%" alt="GIF editor: cropping to 9:16, choosing the part and checking the size"></p>
 
 <p align="center">
-  App de Windows para baixar vídeo, música e GIF.<br>
-  Feito por <a href="https://www.twitch.tv/pandashu">PandaShu</a> e Mira.
+  <img src="imagens/playlist-en.gif" width="49%" alt="Choosing three videos from a playlist and downloading them">
+  <img src="imagens/languages-en.gif" width="49%" alt="Switching the app between languages">
 </p>
 
 <p align="center">
-  <a href="https://github.com/PandaShu/okku/releases/latest"><b>Baixar o Okku</b></a>
-  &nbsp;·&nbsp; <a href="#in-english">In English</a>
+  <img src="imagens/settings-en.gif" width="49%" alt="Settings with notifications, tray and keyboard shortcut">
+  <img src="imagens/update-en.gif" width="49%" alt="Update window with the buttons Update, Later and Skip">
 </p>
 
-## O que ele faz
+It also splits videos with chapters into separate songs, queues up to 5 downloads, converts files from your PC and lets you drag the result straight into Discord.
 
-- Baixa de **Twitter/X, YouTube, Instagram, TikTok, SoundCloud, Twitch e Bluesky**
-- Sai em **MP4, MOV, MP3 ou GIF**, com a qualidade que você escolher
-- Deixa o arquivo no tamanho que você precisa, como **20 MB para o Discord**
-- **Editor de GIF**: escolha o pedaço, corte em 9:16 e veja o peso antes de criar
-- Separa um vídeo com capítulos em **várias músicas**
-- Converte e compacta arquivos do seu PC, sem mudar o original
-- Fila de até 5 downloads, playlist do YouTube e arrastar direto para o Discord
-- Em 9 idiomas
+## Install
 
-## Como instalar
+1. Open the [latest release](https://github.com/PandaShu/okku/releases/latest) and download **Okku-Instalar**.
+2. Run it and press **Install**. It does not ask for an administrator password.
 
-1. Abra a [página de versões](https://github.com/PandaShu/okku/releases/latest).
-2. Baixe o **Okku-Instalar**.
-3. Dê dois cliques e aperte **Instalar**. Não pede senha de administrador.
+Windows may show a blue warning, because the app has no paid signature. If you got it from this page and want to continue, choose *More info*, then *Run anyway*.
 
-Funciona no Windows 10 e 11 de 64 bits.
+Rather not install? Download the **zip**, extract the folder and open Okku.
 
-**O Windows pode mostrar um aviso azul.** Ele aparece porque o app não tem uma assinatura paga. Se você baixou desta página e quiser continuar, clique em *Mais informações* e *Executar assim mesmo*.
+## Safety
 
-Prefere não instalar? Baixe o **zip**, extraia a pasta e abra o Okku.
+- **Signed updates.** Okku refuses any update without the right signature, even if someone breaks into this page.
+- **It goes back by itself.** If a new version does not open on your PC, the previous one returns.
+- **Your data stays with you.** No login and no data collection. The app goes online to download what you ask for, to look for new versions (GitHub) and to keep the download engine up to date (PyPI).
 
-## Atualizações e segurança
+## Support Okku
 
-- Ao abrir, o Okku vê aqui no GitHub se saiu versão nova e **pergunta** se você quer atualizar ou deixar para depois.
-- Cada atualização é assinada. O app recusa qualquer arquivo sem a assinatura certa, mesmo que alguém invada esta página.
-- Se a versão nova não abrir no seu PC, ele volta sozinho para a anterior.
-- O app não pede conta nem senha, não tem propaganda e não coleta seus dados. Ele acessa a internet para baixar o que você pede, para ver se há versão nova (GitHub) e para manter o motor de download em dia (PyPI).
+If it helped you, you can buy the panda some bamboo.
 
-## Use com respeito
+<p align="center">
+  <a href="https://ko-fi.com/pandashu"><img src="imagens/kofi-en.png" width="48%" alt="Ko-fi"></a>
+  <a href="https://livepix.gg/pandashu"><img src="imagens/livepix-en.png" width="48%" alt="LivePix"></a>
+</p>
 
-Baixe só o que é seu ou o que você tem permissão para baixar. Cada site tem as próprias regras, e quem usa é responsável pelo que baixa. O Okku não tem ligação com nenhum dos sites citados.
+## Good to know
 
-## Achou um problema?
+Only download what is yours or what you have permission to download. Each site has its own rules, and you are responsible for what you download. Okku is not affiliated with any of the sites above.
 
-Abra um aviso em [Issues](https://github.com/PandaShu/okku/issues) com um print, o link que você usou e o que estava fazendo. Tudo ali é público: não mande nada pessoal.
-
-## Apoie
-
-O Okku é de graça. Para apoiar: [LivePix](https://livepix.gg/pandashu) ou [Ko-fi](https://ko-fi.com/pandashu).
-
----
-
-## In English
-
-Okku is a free Windows app that downloads videos, music and GIFs from **Twitter/X, YouTube, Instagram, TikTok, SoundCloud, Twitch and Bluesky**. It saves as MP4, MOV, MP3 or GIF, fits files to a size limit such as 20 MB for Discord, and has a GIF editor with 9:16 crop. The app speaks 9 languages.
-
-**Install:** open the [releases page](https://github.com/PandaShu/okku/releases/latest), download **Okku-Instalar** and run it. Windows may show a blue warning because the app has no paid signature; if you got it from this page and want to continue, choose *More info*, then *Run anyway*.
-
-**Updates:** the app checks this page when it opens and always asks before updating. Every update is signed, and the app refuses anything without the right signature.
-
-Only download what is yours or what you have permission to download.
-
----
+Found a problem? Open an [issue](https://github.com/PandaShu/okku/issues) with a screenshot and the link you used. Issues are public, so leave out anything personal.
 
 <details>
-<summary>Programas de outras pessoas que vêm com o Okku</summary>
+<summary>Software and media from other people</summary>
 
 <br>
 
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp): Unlicense
-- [FFmpeg](https://ffmpeg.org), versão completa do [gyan.dev](https://www.gyan.dev/ffmpeg/builds/): GPL v3. Código-fonte em [github.com/FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)
+- [FFmpeg](https://ffmpeg.org), full build from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/): GPL v3. Source at [github.com/FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg)
 - [Python](https://www.python.org): PSF License
 - [Node.js](https://nodejs.org): MIT
 - [pywebview](https://pywebview.flowrl.com): BSD
 
-As licenças completas estão dentro da pasta do app.
-
-O vídeo de demonstração usa *Caminandes 3: Llamigos* e *Caminandes 1: Llama Drama*, do Blender Studio, e *One-eyed Maestro*, de Kevin MacLeod, todos com licença Creative Commons Atribuição.
+The full licenses are inside the app folder. The animations on this page show *Caminandes 3: Llamigos* and titles from the *Blender Open Movies* playlist by Blender Studio, and *One-eyed Maestro* by Kevin MacLeod, all under Creative Commons Attribution.
 
 </details>
+
+<br>
+
+<p align="center"><a href="https://www.twitch.tv/pandashu"><img src="imagens/feito-en.png" width="560" alt="Made by PandaShu and Mira. Come say hi on Twitch"></a></p>
+
+<p align="center"><sub>Made together with AI: <a href="https://claude.com">Claude</a>, by Anthropic.</sub></p>
