@@ -15,6 +15,8 @@
 
 <p align="center"><img src="imagens/gif-editor-en.gif" width="100%" alt="GIF editor: cropping to 9:16, choosing the part and checking the size"></p>
 
+<p align="center"><sub>Film in the demo: <a href="https://studio.blender.org/films/caminandes-3/">Caminandes 3: Llamigos</a>, by the Blender Foundation (Creative Commons Attribution). Excerpts, cropped.</sub></p>
+
 <p align="center">
   <img src="imagens/playlist-en.gif" width="49%" alt="Choosing three videos from a playlist and downloading them">
   <img src="imagens/languages-en.gif" width="49%" alt="Switching the app between languages">
@@ -68,7 +70,7 @@ Found a problem? Open an [issue](https://github.com/PandaShu/okku/issues) with a
 - [Node.js](https://nodejs.org): MIT
 - [pywebview](https://pywebview.flowrl.com): BSD
 
-The full licenses are inside the app folder. The animations on this page show *Caminandes 3: Llamigos* and titles from the *Blender Open Movies* playlist by Blender Studio, and *One-eyed Maestro* by Kevin MacLeod, all under Creative Commons Attribution.
+The full licenses are inside the app folder. The animations on this page show excerpts from [*Caminandes 3: Llamigos*](https://studio.blender.org/films/caminandes-3/), by the Blender Foundation, and titles from the *Blender Open Movies* playlist by Blender Studio, and *One-eyed Maestro* by Kevin MacLeod, all under Creative Commons Attribution.
 
 </details>
 

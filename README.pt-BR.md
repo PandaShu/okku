@@ -15,6 +15,8 @@
 
 <p align="center"><img src="imagens/gif-editor-pt.gif" width="100%" alt="Editor de GIF: corte em 9:16, escolha do pedaço e peso do arquivo"></p>
 
+<p align="center"><sub>Filme da demonstração: <a href="https://studio.blender.org/films/caminandes-3/">Caminandes 3: Llamigos</a>, da Blender Foundation (Creative Commons Atribuição). Trechos recortados.</sub></p>
+
 <p align="center">
   <img src="imagens/playlist-pt.gif" width="49%" alt="Escolhendo três vídeos de uma playlist e baixando">
   <img src="imagens/languages-pt.gif" width="49%" alt="Trocando o idioma do app">
@@ -68,7 +70,7 @@ Achou um problema? Abra um aviso em [Issues](https://github.com/PandaShu/okku/is
 - [Node.js](https://nodejs.org): MIT
 - [pywebview](https://pywebview.flowrl.com): BSD
 
-As licenças completas estão dentro da pasta do app. As animações desta página mostram *Caminandes 3: Llamigos* e títulos da playlist *Blender Open Movies*, do Blender Studio, e *One-eyed Maestro*, de Kevin MacLeod, todos com licença Creative Commons Atribuição.
+As licenças completas estão dentro da pasta do app. As animações desta página mostram trechos de [*Caminandes 3: Llamigos*](https://studio.blender.org/films/caminandes-3/), da Blender Foundation, e títulos da playlist *Blender Open Movies*, do Blender Studio, e *One-eyed Maestro*, de Kevin MacLeod, todos com licença Creative Commons Atribuição.
 
 </details>
 
