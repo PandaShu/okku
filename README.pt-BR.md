@@ -40,6 +40,7 @@ Prefere não instalar? Baixe o **zip**, extraia a pasta e abra o Okku.
 
 ## Segurança
 
+- **Um endereço oficial só.** O Okku só é publicado em [github.com/PandaShu/okku](https://github.com/PandaShu/okku). Uma cópia de outro lugar pode ter sido adulterada.
 - **Atualização assinada.** O Okku recusa qualquer atualização sem a assinatura certa, mesmo que alguém invada esta página.
 - **Volta sozinho.** Se a versão nova não abrir no seu PC, a anterior retorna.
 - **Seus dados ficam com você.** Sem login e sem coleta de dados. O app acessa a internet para baixar o que você pede, para ver se há versão nova (GitHub) e para manter o motor de download em dia (PyPI).

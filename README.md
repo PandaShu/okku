@@ -40,6 +40,7 @@ Rather not install? Download the **zip**, extract the folder and open Okku.
 
 ## Safety
 
+- **One official address.** Okku is only published at [github.com/PandaShu/okku](https://github.com/PandaShu/okku). A copy from anywhere else may have been tampered with.
 - **Signed updates.** Okku refuses any update without the right signature, even if someone breaks into this page.
 - **It goes back by itself.** If a new version does not open on your PC, the previous one returns.
 - **Your data stays with you.** No login and no data collection. The app goes online to download what you ask for, to look for new versions (GitHub) and to keep the download engine up to date (PyPI).
